@@ -4,7 +4,7 @@ I shall Add details here for how to compile linux for Raspberry Pi
 
 Connections:
 
-<img src='https://github.com/akhodeir/Embedded-Linux-using-Dockerfile/blob/main/USB_to_TTL/rpi_ftdi_uart_serial_console-755x1024.jpg' width='400'>
+<img src='https://github.com/akhodeir/Embedded-Linux-using-Dockerfile/blob/main/USB_to_TTL/rpi_ftdi_uart_serial_console-755x1024.jpg' width='250'>
 
 
 commands used : 
