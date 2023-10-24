@@ -22,6 +22,9 @@ commands used :
 
 
 maybe : 
+
 `lsusb`
+
 `sudo modprobe usbserial vendor=0x0403 vendor=0x6001`
+
 `dmesg <-- the device shall TTL appear here`
