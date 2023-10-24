@@ -4,7 +4,7 @@ I shall Add details here for how to compile linux for Raspberry Pi
 
 The Raspberry Pi 4 pinout:
 
-<img src='https://github.com/akhodeir/Embedded-Linux-using-Dockerfile/blob/main/USB_to_TTL/gpios-diagram-939x528.png' width='400'>
+<img src='https://github.com/akhodeir/Embedded-Linux-using-Dockerfile/blob/main/USB_to_TTL/gpios-diagram-939x528.png' width='500'>
 
 
 Connections:
