@@ -6,6 +6,7 @@ Connections:
 
 ![](USB_to_TTL/rpi_ftdi_uart_serial_console-755x1024.jpg)
 
+![](https://github.com/akhodeir/Embedded-Linux-using-Dockerfile/blob/main/USB_to_TTL/rpi_ftdi_uart_serial_console-755x1024.jpg)
 
 
 commands used : 
