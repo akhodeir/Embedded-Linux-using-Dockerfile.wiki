@@ -4,7 +4,7 @@ I shall Add details here for how to compile linux for Raspberry Pi
 
 Connections:
 
-![](https://github.com/akhodeir/Embedded-Linux-using-Dockerfile/blob/main/USB_to_TTL/rpi_ftdi_uart_serial_console-755x1024.jpg =250x250)
+![](https://github.com/akhodeir/Embedded-Linux-using-Dockerfile/blob/main/USB_to_TTL/rpi_ftdi_uart_serial_console-755x1024.jpg)
 
 
 commands used : 
